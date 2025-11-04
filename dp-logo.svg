@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='640' height='160' viewBox='0 0 640 160'>
+<defs><linearGradient id='lg' x1='0' x2='1' y1='0' y2='1'>
+<stop offset='0' stop-color='#0B5377'/><stop offset='1' stop-color='#0079C1'/></linearGradient></defs>
+<rect x='24' y='16' width='128' height='128' rx='22' fill='url(#lg)'/>
+<text x='88' y='96' text-anchor='middle' dominant-baseline='central' font-family='Inter,Arial' font-weight='800' font-size='56' fill='#fff'>dp</text>
+<text x='180' y='90' font-family='Inter,Arial' font-weight='700' font-size='36' fill='#0B2340'>DAEIOU Pharmaceuticals</text>
+</svg>
